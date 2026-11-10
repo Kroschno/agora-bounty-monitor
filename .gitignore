@@ -1,1 +1,7 @@
 monitor.log
+
+# Umgebungsvariablen, niemals committen (Ausnahme: .env.example)
+.env
+.env.*
+!.env.example
+.venv/
